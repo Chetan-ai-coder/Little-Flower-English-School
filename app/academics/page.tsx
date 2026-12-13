@@ -21,7 +21,7 @@ import {
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Academics | Brightwood Academy",
+  title: "Academics | Rajgarh Jhansi",
   description: "Explore our comprehensive curriculum, academic programs, and extracurricular activities designed to nurture well-rounded students.",
 }
 

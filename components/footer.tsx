@@ -52,7 +52,7 @@ export function Footer() {
                 <Twitter className="h-5 w-5" />
                 <span className="sr-only">Twitter</span>
               </Link>
-              <Link href="#" className="opacity-70 hover:opacity-100 transition-opacity">
+              <Link href="https://www.instagram.com/lfes_01" className="opacity-70 hover:opacity-100 transition-opacity">
                 <Instagram className="h-5 w-5" />
                 <span className="sr-only">Instagram</span>
               </Link>
